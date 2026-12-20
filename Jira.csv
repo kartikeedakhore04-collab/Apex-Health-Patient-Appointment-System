@@ -1,0 +1,66 @@
+Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Custom field (Development),Custom field (Issue color),Custom field (Rank),Custom field (Start date),Custom field (Story point estimate),Custom field (Team),Custom field (Vulnerability),Parent,Parent key,Parent summary,Status category,Status category changed
+Patient Registration & Profile,AHP-1,10035,Epic,In Progress,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,Medium,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 6:39 PM,16/Dec/26 6:46 PM,16/Dec/26 6:49 PM,,,0,Enable patients to register and manage their personal profiles.,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},blue,0|i0000d:,,,,,,,,In Progress,16/Dec/26 6:46 PM
+Doctor Information & Availability,AHP-4,10038,Epic,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,Medium,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 6:57 PM,16/Dec/26 6:57 PM,,,,0,Enable patients to view doctor details and check available appointment slots.,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},dark_orange,0|i00017:,,,,,,,,To Do,16/Dec/26 6:57 PM
+Appointment Management,AHP-7,10041,Epic,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,Medium,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 7:03 PM,16/Dec/26 7:03 PM,,,,0,"Enable patients to book, cancel and reschedule their appointments through the system.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},dark_yellow,0|i00024:,,,,,,,,To Do,16/Dec/26 7:03 PM
+Clinic Staff Management,AHP-11,10045,Epic,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,Medium,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 7:09 PM,16/Dec/26 7:09 PM,,,,0,Enable clinic staff to manage appointments and doctors to view their daily appointment schedules.,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},dark_green,0|i00030:,,,,,,,,To Do,16/Dec/26 7:09 PM
+Patient Registration,AHP-2,10036,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,High,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 6:41 PM,16/Dec/26 7:15 PM,16/Dec/26 7:23 PM,,,0,"As a patient, I want to register on the Apex Health appointment system using my personal details so that I can access the system and book appointments.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i0000l:,,,,,10035,AHP-1,Patient Registration & Profile,To Do,16/Dec/26 6:41 PM
+View & Update Patient Profile,AHP-3,10037,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,High,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 6:55 PM,16/Dec/26 7:23 PM,16/Dec/26 7:25 PM,,,0,"*User Story:* 
+
+As a registered patient, I want to view and update my personal profile information so that I can keep my details accurate and up to date.
+
+*Acceptance Criteria:*
+
+# Given the patient is logged in, when they open their profile, then the system should display their registered personal details.
+# Given the patient wants to update their details, when they edit the permitted fields and save the changes, then the system should update the profile successfully.
+# Given the patient enters invalid information, when they save the changes, then the system should display an appropriate validation message.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i00010:,,,,,10035,AHP-1,Patient Registration & Profile,To Do,16/Dec/26 6:55 PM
+View Doctor Details,AHP-5,10039,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,High,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 6:59 PM,16/Dec/26 7:25 PM,16/Dec/26 7:24 PM,,,0,"*User Story:*
+
+As a patient, I want to view doctors' details and specialisations so that I can choose a suitable doctor for my appointment.
+
+*Acceptance Criteria:*
+
+# Given the patient opens the doctor listing, when the page loads, then the system should display the available doctors.
+# Given the patient selects a doctor, when the doctor profile opens, then the system should display the doctor's name, specialisation and relevant details.
+# Given no doctors are available, when the patient opens the doctor listing, then the system should display an appropriate message.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i0001l:,,,,,10038,AHP-4,Doctor Information & Availability,To Do,16/Dec/26 6:59 PM
+View Available Appointment Slots,AHP-6,10040,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,High,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 7:01 PM,16/Dec/26 7:26 PM,16/Dec/26 7:25 PM,,,0,"As a patient, I want to view available appointment slots for my selected doctor so that I can choose a convenient time for my appointment.
+
+*Acceptance Criteria:*
+
+# Given the patient has selected a doctor, when they view the appointment schedule, then the system should display the available time slots.
+# Given a time slot is already booked, when the patient views the schedule, then that slot should not be shown as available.
+# Given no slots are available, when the patient views the schedule, then the system should display an appropriate message.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i0001r:,,,,,10038,AHP-4,Doctor Information & Availability,To Do,16/Dec/26 7:01 PM
+Book an Appointment,AHP-8,10042,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,Highest,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 7:05 PM,16/Dec/26 7:27 PM,16/Dec/26 7:27 PM,,,0,"As a patient, I want to book an appointment with my selected doctor by choosing an available time slot so that I can schedule a consultation conveniently.
+
+*Acceptance Criteria:*
+
+# Given the patient has selected a doctor and an available time slot, when they confirm the booking, then the system should create the appointment successfully.
+# Given the patient tries to book an already occupied slot, when they submit the booking, then the system should prevent the booking and display an appropriate message.
+# Given the appointment is booked successfully, when the booking is completed, then the system should display the appointment confirmation with the doctor, date and time details.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i00029:,,,,,10041,AHP-7,Appointment Management,To Do,16/Dec/26 7:05 PM
+Cancel an Appointment,AHP-9,10043,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,High,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 7:07 PM,16/Dec/26 7:28 PM,16/Dec/26 7:28 PM,,,0,"As a patient, I want to cancel my existing appointment through the system so that I can manage my booking without contacting the receptionist, subject to clinic cancellation policies.
+
+*Acceptance Criteria:*
+
+# Given the patient has an existing appointment, when they select the cancel option, then the system should ask them to confirm the cancellation.
+# Given the patient confirms the cancellation within the permitted cancellation period, when the cancellation is submitted, then the appointment status should be updated to Cancelled.
+# Given the appointment does not meet the clinic's cancellation policy, when the patient attempts to cancel it, then the system should prevent the cancellation and display an appropriate message.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i0002l:,,,,,10041,AHP-7,Appointment Management,To Do,16/Dec/26 7:07 PM
+Reschedule an Appointment,AHP-10,10044,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,High,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 7:08 PM,16/Dec/26 7:29 PM,16/Dec/26 7:28 PM,,,0,"As a patient, I want to reschedule my existing appointment by selecting another available time slot so that I can change my appointment when needed, subject to clinic policies.
+
+*Acceptance Criteria:*
+
+# Given the patient has an existing appointment, when they select the reschedule option, then the system should display available alternative time slots.
+# Given the patient selects an available slot, when they confirm the rescheduling, then the system should update the appointment with the new date and time.
+# Given the selected slot is no longer available or the request does not meet clinic policies, when the patient submits the request, then the system should prevent the rescheduling and display an appropriate message.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i0002p:,,,,,10041,AHP-7,Appointment Management,To Do,16/Dec/26 7:08 PM
+Receptionist Manages Appointments,AHP-12,10046,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,High,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 7:10 PM,16/Dec/26 7:29 PM,16/Dec/26 7:29 PM,,,0,"As a receptionist, I want to view, create and update patient appointments so that I can manage clinic bookings and assist patients when required.
+
+*Acceptance Criteria:*
+
+# Given the receptionist is logged in, when they open the appointment management section, then the system should display the clinic's appointment records.
+# Given a patient requests an appointment through the receptionist, when the receptionist enters the required details and selects an available slot, then the system should create the appointment.
+# Given an existing appointment needs to be updated, when the receptionist makes an authorised change, then the system should save the updated appointment details.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i00033:,,,,,10045,AHP-11,Clinic Staff Management,To Do,16/Dec/26 7:10 PM
+Doctor Views Daily Appointment Schedule,AHP-13,10047,Story,To Do,AHP,Apex Health Project,software,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,Medium,,,,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,16/Dec/26 7:11 PM,16/Dec/26 7:30 PM,16/Dec/26 7:30 PM,,,0,"As a doctor, I want to view my daily appointment schedule so that I can keep track of upcoming patient appointments and manage my consultation time.
+
+*Acceptance Criteria:*
+
+# Given the doctor is logged in, when they open their daily schedule, then the system should display their appointments for the selected date.
+# Given appointments are scheduled, when the doctor views the schedule, then the system should display relevant details such as appointment time and patient name.
+# Given the doctor has no appointments for the selected date, when they open the schedule, then the system should display an appropriate message.",,Kartikee Dakhore,712020:388f5782-8fe3-4e3b-9212-f6835e0f3e82,,,,,,,,,{},,0|i0003d:,,,,,10045,AHP-11,Clinic Staff Management,To Do,16/Dec/26 7:11 PM
